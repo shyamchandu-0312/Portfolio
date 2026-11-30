@@ -28,7 +28,7 @@ node build.mjs      # writes ./dist  (needs Node 18+)
 
 Deployed on Vercel. `vercel.json` runs `node build.mjs`, serves `dist/`, and sets security headers
 (CSP, no framing, no MIME sniffing, referrer policy) and long caching for the fonts.
-Pushing to `main` deploys to production.
+Pushing to `main` deploys to production automatically (Vercel's GitHub integration); other branches get private preview deployments.
 
 ## Layout
 
