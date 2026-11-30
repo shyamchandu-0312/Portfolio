@@ -37,7 +37,7 @@ window.PORTFOLIO = {
     email: 'syam.penumarthi0309@gmail.com',
     location: 'Hyderabad, India',            // '' hides it
     status: 'Available for opportunities',   // '' hides the green "available" badge
-    resume: 'assets/Chandusyam_Penumarthi_Resume.pdf',   // '' hides the Résumé button
+    resume: 'assets/Chandusyam_Penumarthi_Resume.pdf',   // '' hides the Resume button
     avatar: 'assets/avatar.svg',             // swap for your own PNG / WebP / SVG (~4:5 ratio)
     avatarAlt: 'Portrait of Chandu Syam Penumarthi',
     links: [                                 // shown as buttons + rows in Contact, and in search metadata
@@ -245,7 +245,7 @@ window.PORTFOLIO = {
     lead: 'Open to QA automation, API & integration testing, and agentic AI testing roles. If you need quality engineered into UI, API and event layers — let’s talk.',
     emailLabel: 'Email me',
     copyLabel: 'Copy email',
-    resumeLabel: 'Résumé',
+    resumeLabel: 'Resume',
     details: [                               // extra rows under Email / Location / Availability
       { label: 'Focus', value: 'QA Automation · API & Integration · Agentic AI' },
     ],
