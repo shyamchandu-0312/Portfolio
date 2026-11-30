@@ -1,0 +1,9 @@
+# Upload only what the build needs. Everything else in this folder stays private.
+/*
+!/index.html
+!/404.html
+!/config.js
+!/render.js
+!/build.mjs
+!/vercel.json
+!/assets

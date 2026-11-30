@@ -1,0 +1,12 @@
+{
+  "name": "qawithchandu-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio: a live-assembly build animation, content driven entirely by config.js.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
